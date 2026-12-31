@@ -1,0 +1,59 @@
+name: Browser QA and noindex Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: preview-pages
+  cancel-in-progress: true
+jobs:
+  qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser test runner
+        run: |
+          npm install --no-save playwright@1.58.2
+          npx playwright install --with-deps chromium webkit
+      - name: Desktop Chromium and mobile WebKit QA
+        run: |
+          python3 -m http.server 8000 > /tmp/bemyspace-server.log 2>&1 &
+          for i in {1..20}; do curl -fsS http://127.0.0.1:8000/ -o /dev/null && break; sleep 1; done
+          node qa.cjs
+      - name: QA screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: browser-qa
+          path: qa-artifacts/
+          retention-days: 1
+          if-no-files-found: ignore
+      - name: Prepare only the noindex page
+        run: |
+          mkdir -p _site
+          grep -q 'name="robots" content="noindex,nofollow,noarchive"' index.html
+          cp index.html _site/index.html
+          touch _site/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: qa
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy tested preview
+        id: deployment
+        uses: actions/deploy-pages@v4
