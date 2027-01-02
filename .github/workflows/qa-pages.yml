@@ -26,6 +26,23 @@ jobs:
           python3 -m http.server 8000 > /tmp/bemyspace-server.log 2>&1 &
           for i in {1..20}; do curl -fsS http://127.0.0.1:8000/ -o /dev/null && break; sleep 1; done
           node qa.cjs
+          node <<'JS'
+          const { chromium, webkit } = require('playwright');
+          (async () => {
+            for (const [engine,width,height] of [[chromium,1440,900],[webkit,390,844]]) {
+              const browser=await engine.launch();
+              for (const name of ['mindegy-jogakozpont','lions-klub-pecs','almafa-pszichologiai-centrum']) {
+                const page=await browser.newPage({viewport:{width,height}});
+                await page.goto('http://127.0.0.1:8000/helyszin-'+name+'.html');
+                await page.evaluate(()=>document.fonts.ready);
+                const ok=await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1 && document.querySelectorAll('h1').length===1 && document.querySelector('meta[name=robots]').content==='noindex,nofollow,noarchive');
+                if (!ok) throw new Error('Venue layout or noindex failed: '+name);
+                await page.close();
+              }
+              await browser.close();
+            }
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
       - name: QA screenshots
         if: always()
         uses: actions/upload-artifact@v4
@@ -34,11 +51,13 @@ jobs:
           path: qa-artifacts/
           retention-days: 1
           if-no-files-found: ignore
-      - name: Prepare only the noindex page
+      - name: Prepare only the approved noindex pages
         run: |
           mkdir -p _site
-          grep -q 'name="robots" content="noindex,nofollow,noarchive"' index.html
-          cp index.html _site/index.html
+          for file in index.html helyszin-mindegy-jogakozpont.html helyszin-lions-klub-pecs.html helyszin-almafa-pszichologiai-centrum.html; do
+            grep -q 'name="robots" content="noindex,nofollow,noarchive"' "$file"
+            cp "$file" "_site/$file"
+          done
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
