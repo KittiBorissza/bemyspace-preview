@@ -7820,6 +7820,928 @@
       "checked": "2027-01-02",
       "source_type": "visual_observation",
       "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0114",
+      "room_id": "",
+      "room": "",
+      "source": "https://crk.hu/",
+      "image": "https://crk.hu/wp-content/uploads/2022/06/Ciszterci-Rekreacios-Kozpont-Templom-1-opt.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "szek",
+          "value": "Székek vagy ülőbútorok látszanak."
+        },
+        {
+          "field": "termeszetes_feny",
+          "value": "Ablak vagy bejutó természetes fény látszik."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0114",
+      "room_id": "",
+      "room": "",
+      "source": "https://crk.hu/",
+      "image": "https://crk.hu/wp-content/uploads/2022/10/Hatter-Ciszterci-Rekreacios-es-Tovabbkepzesi-Kozpont-Eskuvok-2.1.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "szek",
+          "value": "Székek vagy ülőbútorok látszanak."
+        },
+        {
+          "field": "asztal",
+          "value": "Asztal látszik."
+        },
+        {
+          "field": "termeszetes_feny",
+          "value": "Ablak vagy bejutó természetes fény látszik."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0123",
+      "room_id": "",
+      "room": "",
+      "source": "https://asramstudio.hu/",
+      "image": "https://asramstudio.hu/wp-content/uploads/2026/05/3_y.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "padlo",
+          "value": "Egybefüggő padlófelület látszik; az anyaga nem igazolt."
+        },
+        {
+          "field": "termeszetes_feny",
+          "value": "Ablak vagy bejutó természetes fény látszik."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0123",
+      "room_id": "",
+      "room": "",
+      "source": "https://asramstudio.hu/",
+      "image": "https://asramstudio.hu/wp-content/uploads/2026/05/Nevtelen-terv-2026-05-16T135008.186.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "padlo",
+          "value": "Egybefüggő padlófelület látszik; az anyaga nem igazolt."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0123",
+      "room_id": "",
+      "room": "",
+      "source": "https://asramstudio.hu/",
+      "image": "https://asramstudio.hu/wp-content/uploads/2026/05/Nevtelen-terv-2026-05-16T135051.048.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "padlo",
+          "value": "Egybefüggő padlófelület látszik; az anyaga nem igazolt."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0123",
+      "room_id": "",
+      "room": "",
+      "source": "https://asramstudio.hu/",
+      "image": "https://asramstudio.hu/wp-content/uploads/2026/05/Nevtelen-terv-2026-05-16T135126.586.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "padlo",
+          "value": "Egybefüggő padlófelület látszik; az anyaga nem igazolt."
+        },
+        {
+          "field": "matrac",
+          "value": "Matracok látszanak; használhatóságuk és darabszámuk egyeztetendő."
+        },
+        {
+          "field": "termeszetes_feny",
+          "value": "Ablak vagy bejutó természetes fény látszik."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0123",
+      "room_id": "",
+      "room": "",
+      "source": "https://asramstudio.hu/",
+      "image": "https://asramstudio.hu/wp-content/uploads/2026/05/nagyterem1-768x768.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "padlo",
+          "value": "Egybefüggő padlófelület látszik; az anyaga nem igazolt."
+        },
+        {
+          "field": "termeszetes_feny",
+          "value": "Ablak vagy bejutó természetes fény látszik."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0123",
+      "room_id": "",
+      "room": "",
+      "source": "https://asramstudio.hu/",
+      "image": "https://asramstudio.hu/wp-content/uploads/2026/05/Nevtelen-terv-2026-05-14T160248.076-768x768.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "padlo",
+          "value": "Egybefüggő padlófelület látszik; az anyaga nem igazolt."
+        },
+        {
+          "field": "termeszetes_feny",
+          "value": "Ablak vagy bejutó természetes fény látszik."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0144",
+      "room_id": "",
+      "room": "",
+      "source": "https://himalajaijoga.hu/egyesuleti-informaciok/teremberles/",
+      "image": "https://himalajaijoga.hu/wp-content/uploads/2026/09/Himalajai-Joga-Tradicio-teremberles-top-.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "padlo",
+          "value": "Egybefüggő padlófelület látszik; az anyaga nem igazolt."
+        },
+        {
+          "field": "matrac",
+          "value": "Matracok látszanak; használhatóságuk és darabszámuk egyeztetendő."
+        },
+        {
+          "field": "parna",
+          "value": "Párnák látszanak."
+        },
+        {
+          "field": "termeszetes_feny",
+          "value": "Ablak vagy bejutó természetes fény látszik."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0117",
+      "room_id": "",
+      "room": "",
+      "source": "https://www.thecityfairies.com/pages/studio-teremberles",
+      "image": "https://www.thecityfairies.com/cdn/shop/files/Adobe_Express_-_file_4.jpg?v=1755162584&width=550",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "padlo",
+          "value": "Egybefüggő padlófelület látszik; az anyaga nem igazolt."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0117",
+      "room_id": "",
+      "room": "",
+      "source": "https://www.thecityfairies.com/pages/studio-teremberles",
+      "image": "https://www.thecityfairies.com/cdn/shop/files/Adobe_Express_-_file_1.jpg?v=1755162250&width=550",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "padlo",
+          "value": "Egybefüggő padlófelület látszik; az anyaga nem igazolt."
+        },
+        {
+          "field": "szek",
+          "value": "Székek vagy ülőbútorok látszanak."
+        },
+        {
+          "field": "asztal",
+          "value": "Asztal látszik."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0117",
+      "room_id": "",
+      "room": "",
+      "source": "https://www.thecityfairies.com/pages/studio-teremberles",
+      "image": "https://www.thecityfairies.com/cdn/shop/files/Adobe_Express_-_file_5.jpg?v=1755162584&width=550",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "padlo",
+          "value": "Egybefüggő padlófelület látszik; az anyaga nem igazolt."
+        },
+        {
+          "field": "parna",
+          "value": "Párnák látszanak."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0117",
+      "room_id": "",
+      "room": "",
+      "source": "https://www.thecityfairies.com/pages/studio-teremberles",
+      "image": "https://www.thecityfairies.com/cdn/shop/files/Adobe_Express_-_file_3.jpg?v=1755162581&width=550",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "szek",
+          "value": "Székek vagy ülőbútorok látszanak."
+        },
+        {
+          "field": "asztal",
+          "value": "Asztal látszik."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0117",
+      "room_id": "",
+      "room": "",
+      "source": "https://www.thecityfairies.com/pages/studio-teremberles",
+      "image": "https://www.thecityfairies.com/cdn/shop/files/Adobe_Express_-_file_6.jpg?v=1755162581&width=550",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "padlo",
+          "value": "Egybefüggő padlófelület látszik; az anyaga nem igazolt."
+        },
+        {
+          "field": "matrac",
+          "value": "Matracok látszanak; használhatóságuk és darabszámuk egyeztetendő."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0026",
+      "room_id": "",
+      "room": "",
+      "source": "https://www.brezinakinga.com/teremberles",
+      "image": "https://static.wixstatic.com/media/f3e224_f97f2dfeb71e49e59b7ba990ab08584d~mv2.jpg/v1/fill/w_300,h_300,q_90,enc_avif,quality_auto/f3e224_f97f2dfeb71e49e59b7ba990ab08584d~mv2.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "padlo",
+          "value": "Egybefüggő padlófelület látszik; az anyaga nem igazolt."
+        },
+        {
+          "field": "termeszetes_feny",
+          "value": "Ablak vagy bejutó természetes fény látszik."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0026",
+      "room_id": "",
+      "room": "",
+      "source": "https://www.brezinakinga.com/teremberles",
+      "image": "https://static.wixstatic.com/media/f3e224_0192c916e76b40709d47d9a33f622150~mv2.jpg/v1/fill/w_300,h_300,q_90,enc_avif,quality_auto/f3e224_0192c916e76b40709d47d9a33f622150~mv2.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "padlo",
+          "value": "Egybefüggő padlófelület látszik; az anyaga nem igazolt."
+        },
+        {
+          "field": "tukor",
+          "value": "Tükör látszik."
+        },
+        {
+          "field": "termeszetes_feny",
+          "value": "Ablak vagy bejutó természetes fény látszik."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0026",
+      "room_id": "",
+      "room": "",
+      "source": "https://www.brezinakinga.com/teremberles",
+      "image": "https://static.wixstatic.com/media/f3e224_0a9540eceb134028b75f69009b54fe65~mv2.jpg/v1/fill/w_300,h_300,q_90,enc_avif,quality_auto/f3e224_0a9540eceb134028b75f69009b54fe65~mv2.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "padlo",
+          "value": "Egybefüggő padlófelület látszik; az anyaga nem igazolt."
+        },
+        {
+          "field": "tukor",
+          "value": "Tükör látszik."
+        },
+        {
+          "field": "termeszetes_feny",
+          "value": "Ablak vagy bejutó természetes fény látszik."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0036",
+      "room_id": "",
+      "room": "",
+      "source": "https://chilisalsa.hu/teremberles/",
+      "image": "https://chilisalsa.hu/wp-content/uploads/2017/02/chilisalsa-hold-terem-6.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "padlo",
+          "value": "Egybefüggő padlófelület látszik; az anyaga nem igazolt."
+        },
+        {
+          "field": "szek",
+          "value": "Székek vagy ülőbútorok látszanak."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0036",
+      "room_id": "",
+      "room": "",
+      "source": "https://chilisalsa.hu/teremberles/",
+      "image": "https://chilisalsa.hu/wp-content/uploads/2017/02/chilisalsa-hold-terem-4.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "padlo",
+          "value": "Egybefüggő padlófelület látszik; az anyaga nem igazolt."
+        },
+        {
+          "field": "tukor",
+          "value": "Tükör látszik."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0036",
+      "room_id": "",
+      "room": "",
+      "source": "https://chilisalsa.hu/teremberles/",
+      "image": "https://chilisalsa.hu/wp-content/uploads/2017/02/chilisalsa-hold-terem-3.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "padlo",
+          "value": "Egybefüggő padlófelület látszik; az anyaga nem igazolt."
+        },
+        {
+          "field": "szek",
+          "value": "Székek vagy ülőbútorok látszanak."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0036",
+      "room_id": "",
+      "room": "",
+      "source": "https://chilisalsa.hu/teremberles/",
+      "image": "https://chilisalsa.hu/wp-content/uploads/2017/02/chilisalsa-hold-terem-2.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "padlo",
+          "value": "Egybefüggő padlófelület látszik; az anyaga nem igazolt."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0036",
+      "room_id": "",
+      "room": "",
+      "source": "https://chilisalsa.hu/teremberles/",
+      "image": "https://chilisalsa.hu/wp-content/uploads/2017/02/chilisalsa-hold-terem-1.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "szek",
+          "value": "Székek vagy ülőbútorok látszanak."
+        },
+        {
+          "field": "padlo",
+          "value": "Egybefüggő padlófelület látszik; az anyaga nem igazolt."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0036",
+      "room_id": "",
+      "room": "",
+      "source": "https://chilisalsa.hu/teremberles/",
+      "image": "https://chilisalsa.hu/wp-content/uploads/2017/02/chili-salsa-merkur-terem-1.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "padlo",
+          "value": "Egybefüggő padlófelület látszik; az anyaga nem igazolt."
+        },
+        {
+          "field": "tukor",
+          "value": "Tükör látszik."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0057",
+      "room_id": "",
+      "room": "",
+      "source": "https://www.urbanfood.hu/teremberles/",
+      "image": "https://mlxmingzbrge.i.optimole.com/w:1920/h:1280/q:mauto/f:best/https://www.urbanfood.hu/wp-content/uploads/2019/08/urbanfood-89-20190218.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "szek",
+          "value": "Székek vagy ülőbútorok látszanak."
+        },
+        {
+          "field": "asztal",
+          "value": "Asztal látszik."
+        },
+        {
+          "field": "termeszetes_feny",
+          "value": "Ablak vagy bejutó természetes fény látszik."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0057",
+      "room_id": "",
+      "room": "",
+      "source": "https://www.urbanfood.hu/teremberles/",
+      "image": "https://mlxmingzbrge.i.optimole.com/w:1920/h:1280/q:mauto/f:best/https://www.urbanfood.hu/wp-content/uploads/2019/08/urbanfood-141-20190218.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "szek",
+          "value": "Székek vagy ülőbútorok látszanak."
+        },
+        {
+          "field": "asztal",
+          "value": "Asztal látszik."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0017",
+      "room_id": "",
+      "room": "",
+      "source": "https://www.vibesandstuff.hu/teremberles",
+      "image": "https://static.wixstatic.com/media/41eede_102a032b782d4b358e4e59851367b821~mv2.jpg/v1/fit/w_777,h_518,q_90,enc_avif,quality_auto/41eede_102a032b782d4b358e4e59851367b821~mv2.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "padlo",
+          "value": "Egybefüggő padlófelület látszik; az anyaga nem igazolt."
+        },
+        {
+          "field": "tukor",
+          "value": "Tükör látszik."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0017",
+      "room_id": "",
+      "room": "",
+      "source": "https://www.vibesandstuff.hu/teremberles",
+      "image": "https://static.wixstatic.com/media/41eede_b8c8f68882b9428ea330bbdcb42c1f7f~mv2.jpg/v1/fit/w_777,h_518,q_90,enc_avif,quality_auto/41eede_b8c8f68882b9428ea330bbdcb42c1f7f~mv2.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "padlo",
+          "value": "Egybefüggő padlófelület látszik; az anyaga nem igazolt."
+        },
+        {
+          "field": "tukor",
+          "value": "Tükör látszik."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0143",
+      "room_id": "",
+      "room": "",
+      "source": "https://www.visszhangdramacsoport.hu/teremberles",
+      "image": "https://static.wixstatic.com/media/ca7be4_f6edd5745f514d5ba61f39e11a92ac48~mv2.jpg/v1/fit/w_1920,h_476,q_90,enc_avif,quality_auto/ca7be4_f6edd5745f514d5ba61f39e11a92ac48~mv2.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "padlo",
+          "value": "Egybefüggő padlófelület látszik; az anyaga nem igazolt."
+        },
+        {
+          "field": "szek",
+          "value": "Székek vagy ülőbútorok látszanak."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0143",
+      "room_id": "",
+      "room": "",
+      "source": "https://www.visszhangdramacsoport.hu/teremberles",
+      "image": "https://static.wixstatic.com/media/ca7be4_7aaf364ece6245129fd2afc7f6f974b4~mv2.jpg/v1/fit/w_1920,h_476,q_90,enc_avif,quality_auto/ca7be4_7aaf364ece6245129fd2afc7f6f974b4~mv2.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "padlo",
+          "value": "Egybefüggő padlófelület látszik; az anyaga nem igazolt."
+        },
+        {
+          "field": "szek",
+          "value": "Székek vagy ülőbútorok látszanak."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0143",
+      "room_id": "",
+      "room": "",
+      "source": "https://www.visszhangdramacsoport.hu/teremberles",
+      "image": "https://static.wixstatic.com/media/ca7be4_f0e7f66432694e859c3294d46bbfa7f2~mv2.jpg/v1/fit/w_1920,h_476,q_90,enc_avif,quality_auto/ca7be4_f0e7f66432694e859c3294d46bbfa7f2~mv2.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "padlo",
+          "value": "Egybefüggő padlófelület látszik; az anyaga nem igazolt."
+        },
+        {
+          "field": "szek",
+          "value": "Székek vagy ülőbútorok látszanak."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0143",
+      "room_id": "",
+      "room": "",
+      "source": "https://www.visszhangdramacsoport.hu/teremberles",
+      "image": "https://static.wixstatic.com/media/ca7be4_cc233741f51a4a37a077bc10c9ca4b89~mv2.jpg/v1/fit/w_1920,h_476,q_90,enc_avif,quality_auto/ca7be4_cc233741f51a4a37a077bc10c9ca4b89~mv2.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "padlo",
+          "value": "Egybefüggő padlófelület látszik; az anyaga nem igazolt."
+        },
+        {
+          "field": "szek",
+          "value": "Székek vagy ülőbútorok látszanak."
+        },
+        {
+          "field": "termeszetes_feny",
+          "value": "Ablak vagy bejutó természetes fény látszik."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0097",
+      "room_id": "",
+      "room": "",
+      "source": "https://yogita.hu/teremberles/",
+      "image": "https://yogita.hu/wp-content/uploads/2025/10/2dc3b50e-5dbb-41be-bb1f-acc54e6f03be-1024x768.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "szek",
+          "value": "Székek vagy ülőbútorok látszanak."
+        },
+        {
+          "field": "asztal",
+          "value": "Asztal látszik."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0097",
+      "room_id": "",
+      "room": "",
+      "source": "https://yogita.hu/teremberles/",
+      "image": "https://yogita.hu/wp-content/uploads/2025/10/aa008193-ed7b-4af7-9bf4-4d0f1d439658-1024x768.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "padlo",
+          "value": "Egybefüggő padlófelület látszik; az anyaga nem igazolt."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0097",
+      "room_id": "",
+      "room": "",
+      "source": "https://yogita.hu/teremberles/",
+      "image": "https://yogita.hu/wp-content/uploads/2025/09/yogita_jogastudio_brand_fotozas_highlight_kep-03-1-1024x683.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "matrac",
+          "value": "Matracok látszanak; használhatóságuk és darabszámuk egyeztetendő."
+        },
+        {
+          "field": "parna",
+          "value": "Párnák látszanak."
+        },
+        {
+          "field": "takaro",
+          "value": "Takaró látszik."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0206",
+      "room_id": "",
+      "room": "",
+      "source": "https://somogyierdokhaza.hu/teremberlet/",
+      "image": "https://somogyierdokhaza.hu/wp-content/uploads/2026/04/Terem1.png",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "asztal",
+          "value": "Asztal látszik."
+        },
+        {
+          "field": "szek",
+          "value": "Székek vagy ülőbútorok látszanak."
+        },
+        {
+          "field": "vetitovaszon",
+          "value": "Vetítővászon látszik."
+        },
+        {
+          "field": "padlo",
+          "value": "Egybefüggő padlófelület látszik; az anyaga nem igazolt."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0206",
+      "room_id": "",
+      "room": "",
+      "source": "https://somogyierdokhaza.hu/teremberlet/",
+      "image": "https://somogyierdokhaza.hu/wp-content/uploads/2026/04/Terem2.png",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "szek",
+          "value": "Székek vagy ülőbútorok látszanak."
+        },
+        {
+          "field": "vetitovaszon",
+          "value": "Vetítővászon látszik."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0240",
+      "room_id": "",
+      "room": "",
+      "source": "https://papaipartestulet.hu/rendezvenyterem-berles/",
+      "image": "https://papaipartestulet.hu/wp-content/uploads/2025/11/20250928_133148.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "asztal",
+          "value": "Asztal látszik."
+        },
+        {
+          "field": "szek",
+          "value": "Székek vagy ülőbútorok látszanak."
+        },
+        {
+          "field": "termeszetes_feny",
+          "value": "Ablak vagy bejutó természetes fény látszik."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0143",
+      "room_id": "",
+      "room": "",
+      "source": "https://www.visszhangdramacsoport.hu/teremberles",
+      "image": "https://static.wixstatic.com/media/ca7be4_2b612015bfec4587a59daecdcc54b41c~mv2.jpg/v1/fit/w_1920,h_476,q_90,enc_avif,quality_auto/ca7be4_2b612015bfec4587a59daecdcc54b41c~mv2.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "padlo",
+          "value": "Egybefüggő padlófelület látszik; az anyaga nem igazolt."
+        },
+        {
+          "field": "szek",
+          "value": "Székek vagy ülőbútorok látszanak."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0091",
+      "room_id": "",
+      "room": "",
+      "source": "https://lelekhangalapitvany.hu/helyisegek-a-lelekhang-fenyterben/",
+      "image": "https://lelekhangalapitvany.hu/wp-content/uploads/2023/06/ARANY-FenyTer-3-scaled-e1687777598894-768x384.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "szek",
+          "value": "Székek vagy ülőbútorok látszanak."
+        },
+        {
+          "field": "asztal",
+          "value": "Asztal látszik."
+        },
+        {
+          "field": "termeszetes_feny",
+          "value": "Ablak vagy bejutó természetes fény látszik."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0091",
+      "room_id": "",
+      "room": "",
+      "source": "https://lelekhangalapitvany.hu/helyisegek-a-lelekhang-fenyterben/",
+      "image": "https://lelekhangalapitvany.hu/wp-content/uploads/2023/06/ARANY-FenyTer-7-scaled-e1687777677338-768x354.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "padlo",
+          "value": "Egybefüggő padlófelület látszik; az anyaga nem igazolt."
+        },
+        {
+          "field": "szek",
+          "value": "Székek vagy ülőbútorok látszanak."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0091",
+      "room_id": "",
+      "room": "",
+      "source": "https://lelekhangalapitvany.hu/helyisegek-a-lelekhang-fenyterben/",
+      "image": "https://lelekhangalapitvany.hu/wp-content/uploads/2023/06/ARANY-FenyTer-8-scaled-e1687777723120-768x354.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "padlo",
+          "value": "Egybefüggő padlófelület látszik; az anyaga nem igazolt."
+        },
+        {
+          "field": "szek",
+          "value": "Székek vagy ülőbútorok látszanak."
+        },
+        {
+          "field": "termeszetes_feny",
+          "value": "Ablak vagy bejutó természetes fény látszik."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
+    },
+    {
+      "venue_id": "BMS-0091",
+      "room_id": "",
+      "room": "",
+      "source": "https://lelekhangalapitvany.hu/helyisegek-a-lelekhang-fenyterben/",
+      "image": "https://lelekhangalapitvany.hu/wp-content/uploads/2023/06/ARANY-FenyTer-9-scaled-e1687777788787-768x354.jpg",
+      "caption": "Helyszíni fotó – pontos terem nem azonosított",
+      "observations": [
+        {
+          "field": "padlo",
+          "value": "Egybefüggő padlófelület látszik; az anyaga nem igazolt."
+        },
+        {
+          "field": "szek",
+          "value": "Székek vagy ülőbútorok látszanak."
+        }
+      ],
+      "checked": "2027-01-02",
+      "source_type": "visual_observation",
+      "license_verified": false
     }
   ]
 }

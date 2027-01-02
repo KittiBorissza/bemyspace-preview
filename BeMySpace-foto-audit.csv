@@ -1,7 +1,7 @@
 ﻿venue_id,helyszin,varos,forrasok_szama,forras_statusz,kepjelolt,vizualisan_atnezett,elfogadott_fotok,kepbol_megfigyelt_adottsagok,kovetkezo_lepes
 BMS-0241,Nagy László VMK,Ajka,1,http 403,0,0,0,,tulajdonosi fotó és engedély kérése
 BMS-0249,Lélek Központ,Baja,2,ok | ok,9,0,0,,tulajdonosi fotó és engedély kérése
-BMS-0114,Ciszterci Rendezvény- és Üdülőközpont,Balatonalmádi,1,ok,9,3,0,,tulajdonosi fotó és engedély kérése
+BMS-0114,Ciszterci Rendezvény- és Üdülőközpont,Balatonalmádi,1,ok,9,7,2,asztal; szek; termeszetes_feny,fotójog és aktuális felszerelés megerősítése
 BMS-0064,Hotel Villa Pax,Balatonalmádi,1,http 503,0,0,0,,tulajdonosi fotó és engedély kérése
 BMS-0137,Kerényi Imre Kult-Magtár / Kolostor,Balatonalmádi,1,ok,9,3,1,padlo,fotójog és aktuális felszerelés megerősítése
 BMS-0095,Kőrösi Balatonalmádi Üdülő,Balatonalmádi,1,ok,3,3,0,,tulajdonosi fotó és engedély kérése
@@ -10,8 +10,8 @@ BMS-0271,Szőlőskislaki Közösségi Tér,Balatonboglár,2,ok | ok,0,0,0,,tulaj
 BMS-0270,Varga Béla Művelődési Ház,Balatonboglár,2,ok | ok,0,0,0,,tulajdonosi fotó és engedély kérése
 BMS-0063,AZ Iroda,Balatonfüred,1,ok,1,1,0,,tulajdonosi fotó és engedély kérése
 BMS-0113,Akadémia Hotel,Balatonfüred,2,ok | ok,2,2,2,padlo; szek; termeszetes_feny,fotójog és aktuális felszerelés megerősítése
-BMS-0093,Hotel Annuska,Balatonfüred,2,ok | ok,9,3,0,,tulajdonosi fotó és engedély kérése
-BMS-0112,Hotel Margaréta,Balatonfüred,2,ok | ok,9,3,0,,tulajdonosi fotó és engedély kérése
+BMS-0093,Hotel Annuska,Balatonfüred,2,ok | ok,9,7,0,,tulajdonosi fotó és engedély kérése
+BMS-0112,Hotel Margaréta,Balatonfüred,2,ok | ok,9,9,0,,tulajdonosi fotó és engedély kérése
 BMS-0092,MindEgy Jógaközpont,Balatonfüred,1,ok,0,0,2,matrac; padlo; parna; termeszetes_feny,fotójog és aktuális felszerelés megerősítése
 BMS-0306,Fűzfőfürdői Közösségi és Rendezvénytér,Balatonfűzfő,1,pdf,0,0,0,,tulajdonosi fotó és engedély kérése
 BMS-0305,Vágfalvi Ottó Művelődési Központ,Balatonfűzfő,1,pdf,0,0,0,,tulajdonosi fotó és engedély kérése
@@ -23,7 +23,7 @@ BMS-0085,Almafa Pszichológiai Centrum,Budapest,1,ok,9,3,3,padlo; szek; termesze
 BMS-0021,Antré Mozgásstúdió,Budapest,1,ok,5,3,0,,tulajdonosi fotó és engedély kérése
 BMS-0122,Arnold Secret Fitness,Budapest,1,ok,3,3,1,padlo; tukor,fotójog és aktuális felszerelés megerősítése
 BMS-0035,ArtMed Motion,Budapest,1,ok,2,2,1,balettrud; padlo; tukor,fotójog és aktuális felszerelés megerősítése
-BMS-0123,Asram – Tátra utcai stúdió,Budapest,1,ok,9,3,0,,tulajdonosi fotó és engedély kérése
+BMS-0123,Asram – Tátra utcai stúdió,Budapest,1,ok,9,9,6,matrac; padlo; termeszetes_feny,fotójog és aktuális felszerelés megerősítése
 BMS-0013,Avatar Szépségszalon terme,Budapest,1,ok,6,3,3,asztal; padlo; szek; termeszetes_feny,fotójog és aktuális felszerelés megerősítése
 BMS-0100,BM6 Studio,Budapest,1,ok,4,0,0,,tulajdonosi fotó és engedély kérése
 BMS-0047,BTY Cabinet,Budapest,1,ok,7,3,1,klima; padlo; vetitovaszon,fotójog és aktuális felszerelés megerősítése
@@ -47,7 +47,7 @@ BMS-0105,Forrás Stúdió – Terembérlés Buda,Budapest,1,ok,9,1,1,padlo; szek
 BMS-0050,Fém Színház,Budapest,1,http 404,0,0,0,,tulajdonosi fotó és engedély kérése
 BMS-0088,Garay Dance Corner,Budapest,1,ok,1,0,0,,tulajdonosi fotó és engedély kérése
 BMS-0044,HaikuBár,Budapest,1,ok,0,0,0,,tulajdonosi fotó és engedély kérése
-BMS-0144,Himalájai Jóga Tradíció Központja,Budapest,1,ok,8,1,0,,tulajdonosi fotó és engedély kérése
+BMS-0144,Himalájai Jóga Tradíció Központja,Budapest,1,ok,8,6,1,matrac; padlo; parna; termeszetes_feny,fotójog és aktuális felszerelés megerősítése
 BMS-0161,Hölgyválasz Táncstúdió,Budapest,2,ok | ok,5,1,1,padlo; tukor,fotójog és aktuális felszerelés megerősítése
 BMS-0096,Impulz Mozgásközpont,Budapest,1,ok,4,1,1,oltozo,fotójog és aktuális felszerelés megerősítése
 BMS-0051,Inspirituál Központ – Élet terem,Budapest,1,ok,9,1,1,asztal; flipchart; szek; termeszetes_feny,fotójog és aktuális felszerelés megerősítése
@@ -121,21 +121,21 @@ BMS-0076,Sárrét Közösségi Tér,Budapest,1,ok,0,0,0,,tulajdonosi fotó és e
 BMS-0042,Teret Adunk,Budapest,1,ok,9,3,2,asztal; padlo; szek,fotójog és aktuális felszerelés megerősítése
 BMS-0052,Termem,Budapest,1,ok,8,2,0,,tulajdonosi fotó és engedély kérése
 BMS-0004,Thalas Stúdió,Budapest,1,ok,9,2,2,matrac; padlo; takaro; termeszetes_feny; tukor,fotójog és aktuális felszerelés megerősítése
-BMS-0117,The City Fairies,Budapest,3,ok | ok | ok,9,3,0,,tulajdonosi fotó és engedély kérése
+BMS-0117,The City Fairies,Budapest,3,ok | ok | ok,9,9,5,asztal; matrac; padlo; parna; szek,fotójog és aktuális felszerelés megerősítése
 BMS-0011,The Shala Buda,Budapest,1,ok,2,0,0,,tulajdonosi fotó és engedély kérése
-BMS-0026,The Shift,Budapest,2,ok | ok,9,0,0,,tulajdonosi fotó és engedély kérése
+BMS-0026,The Shift,Budapest,2,ok | ok,9,3,3,padlo; termeszetes_feny; tukor,fotójog és aktuális felszerelés megerősítése
 BMS-0108,Thököly úti kiadó terem,Budapest,1,ok,5,1,0,,tulajdonosi fotó és engedély kérése
 BMS-0066,Triola,Budapest,1,ok,0,0,0,,tulajdonosi fotó és engedély kérése
-BMS-0036,Tánctemplom (Chili Salsa),Budapest,1,ok,9,0,0,,tulajdonosi fotó és engedély kérése
-BMS-0057,Urbanfood,Budapest,1,ok,9,0,0,,tulajdonosi fotó és engedély kérése
+BMS-0036,Tánctemplom (Chili Salsa),Budapest,1,ok,9,6,6,padlo; szek; tukor,fotójog és aktuális felszerelés megerősítése
+BMS-0057,Urbanfood,Budapest,1,ok,9,6,2,asztal; szek; termeszetes_feny,fotójog és aktuális felszerelés megerősítése
 BMS-0089,V29 Studio,Budapest,1,ok,0,0,0,,tulajdonosi fotó és engedély kérése
-BMS-0017,Vibes and Stuff,Budapest,1,ok,8,0,0,,tulajdonosi fotó és engedély kérése
-BMS-0143,Visszhang Önismereti Drámacsoport,Budapest,2,ok | ok,9,0,0,,tulajdonosi fotó és engedély kérése
+BMS-0017,Vibes and Stuff,Budapest,1,ok,8,3,2,padlo; tukor,fotójog és aktuális felszerelés megerősítése
+BMS-0143,Visszhang Önismereti Drámacsoport,Budapest,2,ok | ok,9,5,5,padlo; szek; termeszetes_feny,fotójog és aktuális felszerelés megerősítése
 BMS-0073,Wekerlei Kultúrház,Budapest,1,http 503,0,0,0,,tulajdonosi fotó és engedély kérése
 BMS-0038,White Lotus Yoga Studio,Budapest,1,ok,1,1,0,,tulajdonosi fotó és engedély kérése
 BMS-0080,Yoga Home Buda,Budapest,1,ok,0,0,0,,tulajdonosi fotó és engedély kérése
 BMS-0012,Yogaterrace Studio,Budapest,1,ok,4,0,0,,tulajdonosi fotó és engedély kérése
-BMS-0097,Yogita Jógastúdió,Budapest,1,ok,6,0,0,,tulajdonosi fotó és engedély kérése
+BMS-0097,Yogita Jógastúdió,Budapest,1,ok,6,3,3,asztal; matrac; padlo; parna; szek; takaro,fotójog és aktuális felszerelés megerősítése
 BMS-0007,Zenta Stúdió,Budapest,1,ok,0,0,0,,tulajdonosi fotó és engedély kérése
 BMS-0053,Zuglói Civil Ház,Budapest,1,ok,9,3,3,asztal; padlo; szek,fotójog és aktuális felszerelés megerősítése
 BMS-0116,Zöld Zugoly,Budapest,2,ok | ok,4,0,0,,tulajdonosi fotó és engedély kérése
@@ -158,7 +158,7 @@ BMS-0221,TURN 1 – Mikepércsi út 10.,Debrecen,1,ok,5,0,0,,tulajdonosi fotó �
 BMS-0222,TURN 2 – Déli sor 29.,Debrecen,1,ok,5,0,0,,tulajdonosi fotó és engedély kérése
 BMS-0179,TiaDor,Debrecen,2,ok | ReadTimeout,2,2,1,asztal; szek,fotójog és aktuális felszerelés megerősítése
 BMS-0239,Harmónia Központ,Dunakeszi,1,ok,1,1,1,padlo; termeszetes_feny; tukor,fotójog és aktuális felszerelés megerősítése
-BMS-0196,Civil Közösségek Háza,Eger,2,ok | ok,9,3,0,,tulajdonosi fotó és engedély kérése
+BMS-0196,Civil Közösségek Háza,Eger,2,ok | ok,9,9,0,,tulajdonosi fotó és engedély kérése
 BMS-0192,Egri Kulturális és Művészeti Központ,Eger,1,ok,9,3,3,padlo; szek; termeszetes_feny,fotójog és aktuális felszerelés megerősítése
 BMS-0229,Gong Faház,Eger,2,ok | ReadTimeout,4,3,1,padlo; termeszetes_feny,fotójog és aktuális felszerelés megerősítése
 BMS-0194,Ipartestület,Eger,2,http 503 | ReadTimeout,0,0,0,,tulajdonosi fotó és engedély kérése
@@ -188,7 +188,7 @@ BMS-0282,Déryné Rendezvényház,Jászberény,1,ReadTimeout,0,0,0,,tulajdonosi 
 BMS-0280,Elementa Stúdió,Jászberény,1,ok,9,3,3,klima; szek; termeszetes_feny,fotójog és aktuális felszerelés megerősítése
 BMS-0281,Manósziget,Jászberény,1,ReadTimeout,0,0,0,,tulajdonosi fotó és engedély kérése
 BMS-0283,Seven Padel,Jászberény,1,ReadTimeout,0,0,0,,tulajdonosi fotó és engedély kérése
-BMS-0206,Erdők Háza,Kaposvár,1,ok,7,0,0,,tulajdonosi fotó és engedély kérése
+BMS-0206,Erdők Háza,Kaposvár,1,ok,7,2,2,asztal; padlo; szek; vetitovaszon,fotójog és aktuális felszerelés megerősítése
 BMS-0309,Agymenők Központ,Kecskemét,1,ReadTimeout,0,0,0,,tulajdonosi fotó és engedély kérése
 BMS-0189,Ananda Jógastúdió,Kecskemét,1,ReadTimeout,0,0,0,,tulajdonosi fotó és engedély kérése
 BMS-0265,Hetényegyházi Közösségi Ház,Kecskemét,1,ReadTimeout,0,0,0,,tulajdonosi fotó és engedély kérése
@@ -220,19 +220,19 @@ BMS-0300,Duna Hotel,Paks,1,ok,9,3,3,asztal; szek; termeszetes_feny,fotójog és 
 BMS-0301,Erzsébet Nagy Szálloda,Paks,2,http 202 | http 202,0,0,0,,tulajdonosi fotó és engedély kérése
 BMS-0303,Művészetek Háza,Pilisvörösvár,2,http 403 | http 403,0,0,0,,tulajdonosi fotó és engedély kérése
 BMS-0313,Szívvarázs,Pilisvörösvár,1,ok,9,3,3,asztal; padlo; szek; termeszetes_feny,fotójog és aktuális felszerelés megerősítése
-BMS-0240,Ipartestület,Pápa,2,ok | pdf,7,3,0,,tulajdonosi fotó és engedély kérése
+BMS-0240,Ipartestület,Pápa,2,ok | pdf,7,7,1,asztal; szek; termeszetes_feny,fotójog és aktuális felszerelés megerősítése
 BMS-0256,Apáczai Művelődési Ház,Pécs,1,ok,9,3,3,asztal; padlo; szek; szinpad; termeszetes_feny,fotójog és aktuális felszerelés megerősítése
 BMS-0258,Civil Közösségek Háza,Pécs,2,http 503 | http 503,0,0,0,,tulajdonosi fotó és engedély kérése
 BMS-0217,Jógaház,Pécs,2,http 403 | http 403,0,0,0,,tulajdonosi fotó és engedély kérése
 BMS-0257,Katedra,Pécs,1,ok,5,3,3,asztal; klima; szek; termeszetes_feny,fotójog és aktuális felszerelés megerősítése
 BMS-0171,Klub74,Pécs,1,ok,3,0,0,,tulajdonosi fotó és engedély kérése
 BMS-0167,LIONS Klub,Pécs,1,ok,2,2,2,asztal; padlo; szek; termeszetes_feny,fotójog és aktuális felszerelés megerősítése
-BMS-0307,Manna Alapítvány,Pécs,1,ok,9,3,0,,tulajdonosi fotó és engedély kérése
+BMS-0307,Manna Alapítvány,Pécs,1,ok,9,9,0,,tulajdonosi fotó és engedély kérése
 BMS-0216,Rezzen,Pécs,1,ok,9,3,1,matrac; padlo; parna; takaro; termeszetes_feny,fotójog és aktuális felszerelés megerősítése
 BMS-0165,Uránvárosi Művelődési Ház,Pécs,1,ok,6,3,3,asztal; hangtechnika; padlo; szek; termeszetes_feny,fotójog és aktuális felszerelés megerősítése
 BMS-0160,Civil Ház Siófok,Siófok,2,pdf | http 404,0,0,0,,tulajdonosi fotó és engedély kérése
-BMS-0065,Kálmán Imre Művelődési Központ,Siófok,1,ok,8,3,0,,tulajdonosi fotó és engedély kérése
-BMS-0129,Sió-Heal Jóga & Fitness Stúdió,Siófok,1,ok,9,3,0,,tulajdonosi fotó és engedély kérése
+BMS-0065,Kálmán Imre Művelődési Központ,Siófok,1,ok,8,8,0,,tulajdonosi fotó és engedély kérése
+BMS-0129,Sió-Heal Jóga & Fitness Stúdió,Siófok,1,ok,9,9,0,,tulajdonosi fotó és engedély kérése
 BMS-0094,SunGarden Wellness Hotel,Siófok,1,ok,0,0,0,,tulajdonosi fotó és engedély kérése
 BMS-0127,Szóda Étterem,Siófok,1,ok,9,3,3,asztal; szek; termeszetes_feny,fotójog és aktuális felszerelés megerősítése
 BMS-0195,Nap-Ház,Sopron,1,http 403,0,0,0,,tulajdonosi fotó és engedély kérése
@@ -254,16 +254,16 @@ BMS-0244,Katedra,Szekszárd,1,ok,1,0,0,,tulajdonosi fotó és engedély kérése
 BMS-0243,Teremszekszárd,Szekszárd,1,ok,5,3,3,asztal; szek; termeszetes_feny; vetitovaszon,fotójog és aktuális felszerelés megerősítése
 BMS-0237,Ferenczy Múzeumi Centrum – MűvészetMalom,Szentendre,1,ok,4,3,0,,tulajdonosi fotó és engedély kérése
 BMS-0236,Studio99,Szentendre,1,ok,1,1,0,,tulajdonosi fotó és engedély kérése
-BMS-0311,Ur Eleonóra Galéria,Szentendre,1,ok,8,3,0,,tulajdonosi fotó és engedély kérése
+BMS-0311,Ur Eleonóra Galéria,Szentendre,1,ok,8,6,0,,tulajdonosi fotó és engedély kérése
 BMS-0212,Aba-Novák Agóra,Szolnok,1,ok,9,3,3,padlo; szek; szinpad; termeszetes_feny; vetitovaszon,fotójog és aktuális felszerelés megerősítése
 BMS-0232,Damjanich János Múzeum,Szolnok,1,ok,6,2,1,asztal; szek; termeszetes_feny; vetitovaszon,fotójog és aktuális felszerelés megerősítése
 BMS-0210,Kata Yoga,Szolnok,1,ok,3,3,0,,tulajdonosi fotó és engedély kérése
 BMS-0211,Kertvárosi Közösségi Tér,Szolnok,1,ok,7,2,2,padlo; szek; termeszetes_feny,fotójog és aktuális felszerelés megerősítése
-BMS-0267,Szandaszőlősi Művelődési Ház,Szolnok,2,ok | ok,9,1,0,,tulajdonosi fotó és engedély kérése
+BMS-0267,Szandaszőlősi Művelődési Ház,Szolnok,2,ok | ok,9,2,0,,tulajdonosi fotó és engedély kérése
 BMS-0228,Agora Savaria,Szombathely,1,ok,9,2,0,,tulajdonosi fotó és engedély kérése
 BMS-0188,Herényiek Háza,Szombathely,1,ok,9,0,0,,tulajdonosi fotó és engedély kérése
 BMS-0191,MMIK,Szombathely,1,ok,2,2,0,,tulajdonosi fotó és engedély kérése
-BMS-0187,Világvevő Műhely,Szombathely,1,ok,4,3,0,,tulajdonosi fotó és engedély kérése
+BMS-0187,Világvevő Műhely,Szombathely,1,ok,4,4,0,,tulajdonosi fotó és engedély kérése
 BMS-0190,ZENdülj,Szombathely,1,ok,4,3,3,asztal; matrac; padlo; parna; szek; termeszetes_feny,fotójog és aktuális felszerelés megerősítése
 BMS-0227,Zenit Nyelviskola,Szombathely,1,ok,5,3,0,,tulajdonosi fotó és engedély kérése
 BMS-0185,972 TETRA,Székesfehérvár,1,ok,4,3,0,,tulajdonosi fotó és engedély kérése
@@ -294,7 +294,7 @@ BMS-0126,Kabóca Bábszínház,Veszprém,2,ok | ok,9,3,0,,tulajdonosi fotó és 
 BMS-0061,Katedra Veszprém,Veszprém,1,ok,7,3,1,asztal; szek,fotójog és aktuális felszerelés megerősítése
 BMS-0133,Kádártai Közösségi Ház,Veszprém,1,pdf,0,0,0,,tulajdonosi fotó és engedély kérése
 BMS-0278,Laczkó Dezső Múzeum,Veszprém,1,ok,7,3,2,padlo; szek; termeszetes_feny; vetitovaszon,fotójog és aktuális felszerelés megerősítése
-BMS-0091,Lélekhang FényTér,Veszprém,2,ok | ok,9,3,0,,tulajdonosi fotó és engedély kérése
+BMS-0091,Lélekhang FényTér,Veszprém,2,ok | ok,9,9,4,asztal; padlo; szek; termeszetes_feny,fotójog és aktuális felszerelés megerősítése
 BMS-0060,MTA Veszprémi Területi Bizottság,Veszprém,1,ok,5,1,1,szek; vetitovaszon,fotójog és aktuális felszerelés megerősítése
 BMS-0090,Mangala Jógastúdió,Veszprém,1,ok,6,3,3,egyeb; kezeloagy; matrac; padlo; parna; termeszetes_feny; tukor,fotójog és aktuális felszerelés megerősítése
 BMS-0130,Namai yoga studio,Veszprém,1,ok,0,0,0,,tulajdonosi fotó és engedély kérése
