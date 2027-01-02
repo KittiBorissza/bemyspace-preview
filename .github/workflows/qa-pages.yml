@@ -14,6 +14,8 @@ jobs:
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
+      - name: Generate reviewed public venue pages
+        run: python3 build-profiles.py
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
@@ -26,21 +28,21 @@ jobs:
           python3 -m http.server 8000 > /tmp/bemyspace-server.log 2>&1 &
           for i in {1..20}; do curl -fsS http://127.0.0.1:8000/ -o /dev/null && break; sleep 1; done
           node qa.cjs
+          node qa-profiles.cjs
           node <<'JS'
-          const { chromium, webkit } = require('playwright');
+          const { chromium } = require('playwright');
           (async () => {
-            for (const [engine,width,height] of [[chromium,1440,900],[webkit,390,844]]) {
-              const browser=await engine.launch();
-              for (const name of ['mindegy-jogakozpont','lions-klub-pecs','almafa-pszichologiai-centrum']) {
-                const page=await browser.newPage({viewport:{width,height}});
-                await page.goto('http://127.0.0.1:8000/helyszin-'+name+'.html');
-                await page.evaluate(()=>document.fonts.ready);
-                const ok=await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1 && document.querySelectorAll('h1').length===1 && document.querySelector('meta[name=robots]').content==='noindex,nofollow,noarchive');
-                if (!ok) throw new Error('Venue layout or noindex failed: '+name);
-                await page.close();
-              }
-              await browser.close();
-            }
+            const b = await chromium.launch();
+            try {
+              const p = await b.newPage();
+              await p.goto('http://127.0.0.1:8000/');
+              const a = p.locator('.card h3 a[href^="helyszin-"]').first();
+              await a.waitFor({timeout:30000});
+              const name = await a.innerText();
+              await a.click();
+              if ((await p.locator('h1').innerText()) !== name) throw Error('Profile navigation mismatch');
+              console.log('PASS search links to generated profile');
+            } finally { await b.close(); }
           })().catch(e=>{console.error(e);process.exit(1)});
           JS
       - name: QA screenshots
@@ -54,11 +56,18 @@ jobs:
       - name: Prepare only the approved noindex pages
         run: |
           mkdir -p _site
-          for file in index.html helyszin-mindegy-jogakozpont.html helyszin-lions-klub-pecs.html helyszin-almafa-pszichologiai-centrum.html; do
-            grep -q 'name="robots" content="noindex,nofollow,noarchive"' "$file"
-            cp "$file" "_site/$file"
-          done
-          touch _site/.nojekyll
+          python3 - <<'PY'
+          import json, pathlib, shutil
+          files = ['index.html'] + json.loads(pathlib.Path('profile-manifest.json').read_text())
+          for name in files:
+              assert pathlib.Path(name).name == name
+              p = pathlib.Path(name)
+              assert '<meta name="robots" content="noindex,nofollow,noarchive">' in p.read_text(), name
+              shutil.copyfile(p, pathlib.Path('_site') / name)
+          shutil.copyfile('venue-profile.css', '_site/venue-profile.css')
+          pathlib.Path('_site/.nojekyll').touch()
+          print('Publishing', len(files)-1, 'venue pages; no raw catalogue or build files')
+          PY
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
